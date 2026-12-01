@@ -77,17 +77,11 @@
 				</a>
 
 				<span> + </span>
-				<a href="https://github.com/ipr0310/src44-generator" target="_blank">
+				<a href="https://pir8radio.github.io/src44-generator" target="_blank">
 					<img src={githubSvg} width="50" alt="Github Logo" />
 				</a>
 			</footer>
 
-			<a
-				href="https://github.com/ipr0310"
-				target="_blank"
-				class="w-full inline-block text-center text-neutral-500 font-bold text-leading"
-				>Made with ⚡ By ipr0310</a
-			>
 		</section>
 	</main>
 </form>
